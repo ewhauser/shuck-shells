@@ -1,0 +1,26 @@
+{
+  "version": 3,
+  "kind": "shuck.shells.release",
+  "shell": "bashkit",
+  "release": "0.26.0",
+  "platforms": {
+    "aarch64-darwin": {
+      "url": "https://github.com/everruns/bashkit/releases/download/v0.26.0/bashkit-aarch64-apple-darwin.tar.gz",
+      "sha256": "eca2fd9b65bb1c3d635efbe4943d479b726b85843419f1d276d7178ee2ec8376",
+      "asset_id": 968972852,
+      "asset_digest": "sha256:eca2fd9b65bb1c3d635efbe4943d479b726b85843419f1d276d7178ee2ec8376"
+    },
+    "x86_64-darwin": {
+      "url": "https://github.com/everruns/bashkit/releases/download/v0.26.0/bashkit-x86_64-apple-darwin.tar.gz",
+      "sha256": "e7784fea8817686659934b546bb422aacfbe3b7ae7888e70cd843e22b15827f7",
+      "asset_id": 968972341,
+      "asset_digest": "sha256:e7784fea8817686659934b546bb422aacfbe3b7ae7888e70cd843e22b15827f7"
+    },
+    "x86_64-linux-gnu": {
+      "url": "https://github.com/everruns/bashkit/releases/download/v0.26.0/bashkit-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "7ac114d0f88589bad3aed8550382867e7c8df0062d4d7b06904b75a4e9219c60",
+      "asset_id": 968960784,
+      "asset_digest": "sha256:7ac114d0f88589bad3aed8550382867e7c8df0062d4d7b06904b75a4e9219c60"
+    }
+  }
+}
